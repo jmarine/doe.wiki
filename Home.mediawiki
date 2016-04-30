@@ -1,6 +1,6 @@
 <h1>Domain Object Explorer for JPA / EJB3 entity beans</h1>
 {|- border="0"
-|[[image: https://raw.githubusercontent.com/jmarine/doe/master/images/icon.gif|left]] 
+|[[https://raw.githubusercontent.com/jmarine/doe/master/images/icon.gif|left]] 
 |The '''Domain Object Explorer''' is a desktop application that auto-generates the user interface for your JPA/EJB3 entity beans at runtime, without needing of UI programming (like [http://www.nakedobjects.org Naked Objects], [http://www.jmatter.org JMatter], ...). It can also be deployed as a JavaEE application client into '''Glassfish v2/3/4''' application servers, to centrally manage datasource configuration, update persistence units, and deliver the application to the users via Java Web Start technology.
 |}
 
@@ -28,12 +28,11 @@ __TOC__
 
 
 ==Download==
-There is no stable version, yet. But you can download preview releases from [http://java.net/projects/doe/downloads Downloads section] or [http://java.net/projects/doe/sources/svn/show SVN], where you will find the following projects for NetBeans:<br/>
+There is no stable version, yet. But you can download preview releases from [https://github.com/jmarine/doe/releases Downloads section] or [https://github.com/jmarine/doe GitHub], where you will find the following projects for NetBeans:<br/>
 
 * '''doe4ejb3:''' it's the core library.
 * '''doe4ejb3-app-client:''' it's a Java EE application client (that can be included in the users's enterprise application).
-* '''doe4nb6-suite:''' simple integration module for NetBeans RCP 6.0 (only in "doe 0.2 source" package).
-* '''doe4nb7-suite:''' simple integration module for NetBeans RCP 7.0 beta (only in "doe 0.3.1" source package).
+* '''doe4nb7-suite:''' simple integration module for NetBeans RCP 7.0 beta .
 
 There are also the following example modules:
 * '''doe4ejb3-test-ejb3:''' sample EJB3 entity beans (some are based on  "<a href="http://www.trailsframework.org">trails</a>" demos).
@@ -76,9 +75,9 @@ The application has the following features:
 ==Screenshots==
 {|- border="0"
 |Standalone:<br/>
-<a href="http://java.net/attachments/wiki_images/doe/screenshot.png">[[image: https://raw.githubusercontent.com/jmarine/doe/master/images/screenshot.png|320x240px]]</a>
+<a href="http://java.net/attachments/wiki_images/doe/screenshot.png">[[https://raw.githubusercontent.com/jmarine/doe/master/images/screenshot.png|320x240px]]</a>
 |Integrated with NetBeans Platform:<br/>
-<a href="http://java.net/attachments/wiki_images/doe/screenshot-nb6.png">[[image: https://raw.githubusercontent.com/jmarine/doe/master/images/screenshot-nb6.png|320x240px]]</a>
+<a href="http://java.net/attachments/wiki_images/doe/screenshot-nb6.png">[[https://raw.githubusercontent.com/jmarine/doe/master/images/screenshot-nb6.png|320x240px]]</a>
 |}
 
 
@@ -255,7 +254,7 @@ Future roadmap for the "doe" application ("to do" task list):
 
 ----
 <small>
-<a href="http://java-enterprise.dev.java.net/">[[image: https://raw.githubusercontent.com/jmarine/doe/master/images/foundry-small.gif]]</a>
+<a href="http://java-enterprise.dev.java.net/">[[https://raw.githubusercontent.com/jmarine/doe/master/images/foundry-small.gif]]</a>
 <i>Part of the <a href="http://java-enterprise.dev.java.net/">Java Enterprise Community</a>.</i>
 </small>
 

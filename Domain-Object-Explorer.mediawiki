@@ -1,6 +1,6 @@
 <h2>Develop rapid Java swing applications <br>with JPA / EJB3 entity beans</h2>
 {|- border="0"
-|[[image:logo.gif|left]] 
+|[[logo.gif|logo]] 
 |The '''Domain Object Explorer''' is a desktop application that auto-generates the user interface for your JPA/EJB3 entity beans at runtime, without needing of UI programming (like [http://www.nakedobjects.org Naked Objects], [http://www.jmatter.org JMatter], ...). It can also be deployed as a JavaEE application client into '''Glassfish v2/3/4''' application servers, to centrally manage datasource configuration, update persistence units, and deliver the application to the users via Java Web Start technology.
 |}
 

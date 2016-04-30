@@ -252,9 +252,4 @@ Future roadmap for the "doe" application ("to do" task list):
 **Simple search/view/edition of EJB3 entity objects.
 **Integration with NetBeans 5, Glassfish v2 previews, and TopLink Essentials.
 
-----
-<small>
-<a href="http://java-enterprise.dev.java.net/">[[https://raw.githubusercontent.com/jmarine/doe/master/images/foundry-small.gif]]</a>
-<i>Part of the <a href="http://java-enterprise.dev.java.net/">Java Enterprise Community</a>.</i>
-</small>
 

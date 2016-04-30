@@ -75,9 +75,9 @@ The application has the following features:
 ==Screenshots==
 {|- border="0"
 |Standalone:<br/>
-<a href="http://java.net/attachments/wiki_images/doe/screenshot.png">[[screenshot.png|screenshoot|320x240px]]</a>
+<a href="screenshot.png">[[screenshot.png|320px]]</a>
 |Integrated with NetBeans Platform:<br/>
-<a href="http://java.net/attachments/wiki_images/doe/screenshot-nb6.png">[[screenshot-nb6.png|screenshoot|320x240px]]</a>
+<a href="screenshot-nb6.png">[[screenshot-nb6.png|320px]]</a>
 |}
 
 

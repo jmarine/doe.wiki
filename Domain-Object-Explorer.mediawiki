@@ -111,7 +111,7 @@ public class Recipe implements java.io.Serializable
 </pre>
 
 =====Defining custom actions for an entity=====
-When "doe" application opens an existing entity, it will display additional buttons for each public method annotated with "@org.jdesktop.application.Action" attribute (jsr-296). The default presentation properties of actions defined this way are initialized automatically from their class's ResourceBundle. Developers can use <a href="https://doe.dev.java.net/source/browse/*checkout*/doe/doe4ejb3/src/org/doe4ejb3/util/DOEUtils.java">org.doe4ejb3.util.DOEUtils</a> and <a href="https://doe.dev.java.net/source/browse/*checkout*/doe/doe4ejb3/src/org/doe4ejb3/gui/WindowManager.java">org.doe4ejb3.gui.WindowManager</a> for user interaction. For example:
+When "doe" application opens an existing entity, it will display additional buttons for each public method annotated with "@org.jdesktop.application.Action" attribute (jsr-296). The default presentation properties of actions defined this way are initialized automatically from their class's ResourceBundle. Developers can use <a href="https://github.com/jmarine/doe/blob/master/doe4ejb3/src/org/doe4ejb3/util/DOEUtils.java">org.doe4ejb3.util.DOEUtils</a> and <a href="https://github.com/jmarine/doe/blob/master/doe4ejb3/src/org/doe4ejb3/gui/WindowManager.java">org.doe4ejb3.gui.WindowManager</a> for user interaction. For example:
 <pre>
 @Entity
 public class Recipe implements java.io.Serializable
@@ -133,7 +133,7 @@ public class Recipe implements java.io.Serializable
 The "doe" application can auto-generate the UI at runtime, but it's also possible to customize entity editors in many ways:
 <ol>
 <li><u>Using @org.doe4ejb3.annotation.PropertyDescriptor annotation:</u></li>
-The <a href="https://doe.dev.java.net/source/browse/*checkout*/doe/doe4ejb3/src/org/doe4ejb3/annotation/PropertyDescriptor.java">@PropertyDescriptor</a> annotation allows simple customization of the UI controls for the properties (to change labels, the order of fields, UI control size, ...). It's also possible to use custom UI control types (that must implement the "<a href="https://doe.dev.java.net/source/browse/*checkout*/doe/doe4ejb3/src/org/doe4ejb3/gui/PropertyEditorInterface.java">org.doe4ejb3.gui.PropertyEditorInterface</a>"). For example:
+The <a href="https://doe.dev.java.net/source/browse/*checkout*/doe/doe4ejb3/src/org/doe4ejb3/annotation/PropertyDescriptor.java">@PropertyDescriptor</a> annotation allows simple customization of the UI controls for the properties (to change labels, the order of fields, UI control size, ...). It's also possible to use custom UI control types (that must implement the "<a href="https://github.com/jmarine/doe/blob/master/doe4ejb3/src/org/doe4ejb3/gui/PropertyEditorInterface.java">org.doe4ejb3.gui.PropertyEditorInterface</a>"). For example:
 <pre>
 ...
 @Lob
@@ -150,7 +150,7 @@ You can design the complete UI of an entity editor with <a href="http://abeille.
 <br/><br/>
 
 <li><u>Using compiled Swing UI:</u></li>
-You can also use your favourite GUI builder (like NetBeans IDE) to design the complete Swing UI layout for an entity editor. The class representing the UI should be inherited from JPanel, the UI class name must be specified in the entity class with the <a href="https://doe.dev.java.net/source/browse/*checkout*/doe/doe4ejb3/src/org/doe4ejb3/annotation/EntityDescriptor.java">@org.doe4ejb3.annotation.EntityDescriptor</a>(layoutClassName="uiClassName") annotation, and the UI class must be packaged in the same persistence unit "jar" as the entity class. To bind entity properties with the UI, developers have to design the forms with the apropiate control types (or JPanel container), and publish them as public fields with a similar name in the form class. When the control belongs to an embbedded entity property, use the "_" symbol to separate the embedded entity name of the associated property name. For example:
+You can also use your favourite GUI builder (like NetBeans IDE) to design the complete Swing UI layout for an entity editor. The class representing the UI should be inherited from JPanel, the UI class name must be specified in the entity class with the <a href="https://github.com/jmarine/doe/blob/master/doe4ejb3/src/org/doe4ejb3/annotation/EntityDescriptor.java">@org.doe4ejb3.annotation.EntityDescriptor</a>(layoutClassName="uiClassName") annotation, and the UI class must be packaged in the same persistence unit "jar" as the entity class. To bind entity properties with the UI, developers have to design the forms with the apropiate control types (or JPanel container), and publish them as public fields with a similar name in the form class. When the control belongs to an embbedded entity property, use the "_" symbol to separate the embedded entity name of the associated property name. For example:
 <br/><br/>
 
 <u>Entity class:</u>
@@ -203,8 +203,8 @@ public class PersonEditor extends javax.swing.JPanel
 <br/>
 
 ==Support and participation==
-I hope the "doe" project will be a community supported open-source product, and you could find support  from the project's [http://java.net/projects/doe/forums forums].
-
+I hope the "doe" project will be a community supported open-source product.
+<br/>
 Any volunteers and suggestions?
 <br/>
 

@@ -1,2 +1,2 @@
-## [Database Object Explorer (WEB)](Database-Object-Explorer)
-## [Domain Object Explorer for JPA/EJB3 entity beans](Domain-Object-Explorer)
+### [Database Object Explorer (WEB)](Database-Object-Explorer)
+### [Domain Object Explorer for JPA entity beans (Java swing apps)](Domain-Object-Explorer)

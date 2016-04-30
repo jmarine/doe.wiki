@@ -40,7 +40,7 @@ There are also the following example modules:
 
 
 ==Installation guide==
-#Download, install and start '''Glassfish''' [http://glassfish.java.net/downloads/v2.1.1-final.html v2]/[http://glassfish.java.net/downloads/3.0.1-final.html v3] application server.
+#Download, install and start '''[https://glassfish.java.net/download.html Glassfish]''' application server.
 #If your application is not assembled in EAR format, you should create a new "Enterprise Application" module to deploy the "doe" application client with your JPA/EJB3 entity beans.
 #Define the "doe4ejb3-app-client.jar" application as a java module in "application.xml" deployment descriptor, and include this library at the root level of the EAR archive, and the required libraries in the "/lib" folder (appframework-1.0.3.jar, swing-worker-1.1.jar,  swing-layout-1.0.4.jar, AbsoluteLayout.jar, beansbinding-1.2.1.jar, activation.jar, eclipselink-javax.persistence-2.0.jar, eclipselink-2.2.0.jar, jaxb-api.jar, jaxb-impl.jar, jaxb-xjc.jar,jaxb1-impl.jar, jsr173_api.jar, <a target="_blank" href="http://java.net/downloads/swingx/releases/1.6.2/swingx-1.6.2-bundle.zip">swingx-core-1.6.2.jar</a>, <a target="_blank" href="http://www.antlr2.org/download.html">antlr-2.7.6.jar</a>, <a target="_blank" href="https://abeille.dev.java.net/servlets/ProjectDocumentList?folderID=7802&expandFolder=7802&folderID=7803">Abeille</a>'s formsrt-2.1.0.jar)
 #Define the entity class names in the "META-INF/persistence.xml" descriptor, and assemble the library into the "/lib" folder of the EAR archive.

@@ -1,7 +1,7 @@
 <h1>Domain Object Explorer for JPA / EJB3 entity beans</h1>
 {|- border="0"
-|[[image: icon.gif|left]] 
-|The '''Domain Object Explorer''' is a desktop application that auto-generates the user interface for your JPA/EJB3 entity beans at runtime, without needing of UI programming (like [http://www.nakedobjects.org Naked Objects], [http://www.jmatter.org JMatter], ...). It can also be deployed as a JavaEE application client into '''Glassfish''' [http://glassfish.java.net/downloads/v2.1.1-final.html v2]/[http://glassfish.java.net/downloads/3.1-final.html v3] application servers, to centrally manage datasource configuration, update persistence units, and deliver the application to the users via Java Web Start technology.
+|[[image: https://raw.githubusercontent.com/jmarine/doe/master/images/icon.gif|left]] 
+|The '''Domain Object Explorer''' is a desktop application that auto-generates the user interface for your JPA/EJB3 entity beans at runtime, without needing of UI programming (like [http://www.nakedobjects.org Naked Objects], [http://www.jmatter.org JMatter], ...). It can also be deployed as a JavaEE application client into '''Glassfish v2/3/4''' application servers, to centrally manage datasource configuration, update persistence units, and deliver the application to the users via Java Web Start technology.
 |}
 
 __TOC__
@@ -76,9 +76,9 @@ The application has the following features:
 ==Screenshots==
 {|- border="0"
 |Standalone:<br/>
-<a href="http://java.net/attachments/wiki_images/doe/screenshot.png">[[image: screenshot.png|320x240px]]</a>
+<a href="http://java.net/attachments/wiki_images/doe/screenshot.png">[[image: https://raw.githubusercontent.com/jmarine/doe/master/images/screenshot.png|320x240px]]</a>
 |Integrated with NetBeans Platform:<br/>
-<a href="http://java.net/attachments/wiki_images/doe/screenshot-nb6.png">[[image: screenshot-nb6.png|320x240px]]</a>
+<a href="http://java.net/attachments/wiki_images/doe/screenshot-nb6.png">[[image: https://raw.githubusercontent.com/jmarine/doe/master/images/screenshot-nb6.png|320x240px]]</a>
 |}
 
 
@@ -255,11 +255,7 @@ Future roadmap for the "doe" application ("to do" task list):
 
 ----
 <small>
-<a href="http://java-enterprise.dev.java.net/">[[image: foundry-small.gif]]</a>
+<a href="http://java-enterprise.dev.java.net/">[[image: https://raw.githubusercontent.com/jmarine/doe/master/images/foundry-small.gif]]</a>
 <i>Part of the <a href="http://java-enterprise.dev.java.net/">Java Enterprise Community</a>.</i>
 </small>
 
-<small>
-<a href="http://java-enterprise.dev.java.net/">[[image: foundry-small.gif]]</a>
-<i>[[GoogleAnalyticsTermsOfService|This page uses Google Analytics]].</i>
-</small>

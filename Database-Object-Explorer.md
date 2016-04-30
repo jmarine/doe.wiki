@@ -1,1 +1,1 @@
-This web application discover database objects and allows basic CRUD data operations.
+This web application discovers database objects and allows basic CRUD data operations, without additional programming.

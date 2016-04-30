@@ -1,2 +1,2 @@
-## (Domain Object Explorer)[DomainObjectExplorer]
-## (Data Object Explorer)[DataObjectExplorer]
+## [DataBase Object Explorer](DataObjectExplorer)
+## [Domain Object Explorer for JPA/EJB3 entity beans](DomainObjectExplorer)

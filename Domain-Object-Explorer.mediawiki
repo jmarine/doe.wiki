@@ -75,7 +75,7 @@ The application has the following features:
 ==Screenshots==
 {|- border="0"
 |Standalone:<br/>
-<a href="screenshot.png">[[screenshot.png|thumb|Standalone]]</a>
+[[screenshot.png|thumb|Standalone]]
 |Integrated with NetBeans Platform:<br/>
 <a href="screenshot-nb6.png">[[screenshot-nb6.png|320px]]</a>
 |}

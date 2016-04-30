@@ -1,4 +1,4 @@
-This web application discovers database objects and allows basic CRUD data operations, without additional programming.
+This web application discovers database objects and allows basic CRUD data operations, without any programming.
 
 ### Download
 
